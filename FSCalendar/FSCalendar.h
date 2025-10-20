@@ -22,6 +22,17 @@
 #import "FSCalendarWeekdayView.h"
 #import "FSCalendarHeaderView.h"
 
+#import "FSCalendarCollectionViewLayout.h"
+#import "FSCalendarExtensions.h"
+#import "FSCalendarSeparatorDecorationView.h"
+#import "FSCalendarCalculator.h"
+#import "FSCalendarTransitionCoordinator.h"
+#import "FSCalendarCollectionView.h"
+#import "FSCalendarDynamicHeader.h"
+#import "FSCalendarDelegationFactory.h"
+#import "FSCalendarDelegationProxy.h"
+#import "FScalendarStickyHeader.h"
+
 //! Project version number for FSCalendar.
 FOUNDATION_EXPORT double FSCalendarVersionNumber;
 
